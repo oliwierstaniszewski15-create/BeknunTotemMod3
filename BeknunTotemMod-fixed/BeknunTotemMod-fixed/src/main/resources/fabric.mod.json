@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "beknunoffhand",
+  "version": "${version}",
+  "name": "BeknunOffhand",
+  "description": "Press C in your inventory to swap a Totem of Undying with your offhand item.",
+  "authors": ["Beknun"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.beknun.offhand.BeknunOffhandClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
